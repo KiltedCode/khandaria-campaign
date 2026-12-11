@@ -118,4 +118,8 @@ expect to encourage some Stone Fist warriors to come with us
 she seems encouraged by some of the dangerous animals they come back with from hunting, such as a large bear  
 
 
+flashback: `Faleor` arrives back in Ur'gench  
+successfully stopped the spread of disease  
+the _headband of mental prowess_ waiting for him  
+
 [back to table of contents](/sessions/README.md)
