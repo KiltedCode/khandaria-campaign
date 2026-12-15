@@ -14,4 +14,5 @@ Once we get to know cohorts, consider giving _wand of silence_ to Marc's cleric 
 How to deal with swamp?  
 on short term, water walk (level 3 cleric and shaman) 10 min / level  
 water walk communal (level 2 cleric) but 10 min increments  
- s
+
+remember those that want to help with purple men
