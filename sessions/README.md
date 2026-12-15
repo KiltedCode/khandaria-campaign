@@ -46,6 +46,27 @@ _(reverse chronological order)_
 
 ## Purple Take Down
 
+[December 10, 2026 - Squirrel Chats and Pinesol Whiskey](2026/2026-12-10-squirrel-chats-and-pinesol-whiskey.md)  
+Having won the romp in the swamp against the shambling mounds, the heroes plan for a little more exploring before heading back to the village.  
+
+[November 5, 2026 - Mound and Pound](2026/2026-11-05-mound-and-pound.md)  
+The party is deep in a fight with the shambling mounds. Can they survive the fight and flower bloom or will they become fuel for the swamp?  
+
+[October 22, 2026 - Swampy Fun Time](2026/2026-10-22-swampy-fun-time.md)  
+The party has decided to do more swamp recon to better prepare for what is to come while they wait for a messenger to arrive.  
+
+[October 1, 2026 - Snakes and Stones](2026/2026-10-01-snakes-and-stones.md)  
+The party spends time in the village hoping to learn the way to make some stirge repellant to help them as they venture in.
+
+[September 17, 2026 - Party Stone Fist Anthem](2026/2026-09-17-party-stone-fist-anthem.md)  
+The party returns to the village and offers the gift of the croc, only to find out it is known as "the Great One" Cassie, making the parties instant legens.
+
+[September 3, 2026 - Not So Sweet Flowers](2026/2026-09-03-not-so-sweet-flowers.md)  
+After narrowly escaping `Qa'dat` being dinner for a crocodile, the party needs to decide what comes next for them as they're not out of the swampy waters yet.  
+
+[August 20, 2026 - Crocodile Tears](2026/2026-08-20-crocodile-tears.md)  
+As the party ventures into the swamp, they learn the dangers that await from the creatures that live here.  
+
 [July 16, 2026 - Scouting for Swamp](2026/2026-07-16-scouting-for-swamp.md)  
 Having arrived at Bul'ga'tok to a less than warm welcome, the party plans to scout for the swamp before leading everyone in.  
 
